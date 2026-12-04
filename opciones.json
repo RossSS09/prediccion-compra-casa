@@ -1,0 +1,106 @@
+{
+  "country": [
+    "Australia",
+    "Brazil",
+    "Canada",
+    "China",
+    "France",
+    "Germany",
+    "India",
+    "Japan",
+    "Singapore",
+    "South Africa",
+    "UAE",
+    "UK",
+    "USA"
+  ],
+  "property_type": [
+    "Apartment",
+    "Farmhouse",
+    "Independent House",
+    "Studio",
+    "Townhouse",
+    "Villa"
+  ],
+  "furnishing_status": [
+    "Fully-Furnished",
+    "Semi-Furnished",
+    "Unfurnished"
+  ],
+  "ciudades_por_pais": {
+    "Australia": [
+      "Brisbane",
+      "Melbourne",
+      "Sydney"
+    ],
+    "Brazil": [
+      "Rio de Janeiro",
+      "S\u00e3o Paulo"
+    ],
+    "Canada": [
+      "Montreal",
+      "Toronto",
+      "Vancouver"
+    ],
+    "China": [
+      "Beijing",
+      "Shanghai",
+      "Shenzhen"
+    ],
+    "France": [
+      "Lyon",
+      "Marseille",
+      "Paris"
+    ],
+    "Germany": [
+      "Berlin",
+      "Frankfurt",
+      "Munich"
+    ],
+    "India": [
+      "Bangalore",
+      "Chennai",
+      "Delhi",
+      "Hyderabad",
+      "Mumbai",
+      "Pune"
+    ],
+    "Japan": [
+      "Kyoto",
+      "Osaka",
+      "Tokyo"
+    ],
+    "Singapore": [
+      "Singapore"
+    ],
+    "South Africa": [
+      "Cape Town",
+      "Johannesburg"
+    ],
+    "UAE": [
+      "Abu Dhabi",
+      "Dubai"
+    ],
+    "UK": [
+      "Birmingham",
+      "Liverpool",
+      "London",
+      "Manchester"
+    ],
+    "USA": [
+      "Chicago",
+      "Houston",
+      "Los Angeles",
+      "New York",
+      "San Francisco"
+    ]
+  },
+  "metricas_prueba": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "auc": 0.9999999999999999,
+    "log_loss": 5.151727105824499e-08
+  }
+}
